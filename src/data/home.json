@@ -11,6 +11,10 @@
     { "title": "Applications: explainable AI for healthcare, medical imaging, and scientific discovery" }
   ],
   "awards": [
+    {
+      "year": "Oct 2026",
+      "description": "Our two research works on <strong>Uncovering Inflated Reproducibility–Transfer Associations in Sparse Autoencoders</strong> and <strong>Training-Free Detection of LLM-Generated Text</strong> have been accepted to AAAI 2027! 🎉"
+    },
       {
       "year": "Sep 2026",
       "description": "Our work, “Exploring Advertising Manipulation in Diffusion Image Generation,,” has been accepted to the <strong>The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026)</strong>"
